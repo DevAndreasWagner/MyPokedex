@@ -30,3 +30,8 @@
     --element-steel-color: rgb(3, 113, 157);
     --element-fairy-color: rgb(246, 98, 233);
 }
+
+body {
+    margin: 0;
+    padding: 0;
+}

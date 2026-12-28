@@ -1,0 +1,33 @@
+nav{
+    background-color: rgb(228, 37, 37);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+h1 {
+    margin: 0;
+}
+
+h1,h2,h3,h4 {
+    font-family: "Metrophobic";
+    
+}
+
+section{
+    width: 18rem;
+    display: flex;
+    justify-content: space-between;
+}
+
+input {
+    padding: 0.5rem 1rem;
+}
+
+button {
+    border-radius: 0.5rem;
+    padding: 0 1rem;
+    background-color: cornflowerblue;
+    color: white;
+}
