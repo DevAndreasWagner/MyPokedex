@@ -1,0 +1,32 @@
+@font-face {
+    font-family: "Jersey20";
+    src: url(../assets/fonts/Jersey20-Regular.ttf);
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Metrophobic";
+    src: url(../assets/fonts/Metrophobic-Regular.ttf);
+    font-style: normal;
+}
+
+:root {
+    --element-fire-color: rgb(216, 47, 47);
+    --element-gras-color: rgb(35, 207, 72);
+    --element-water-color: rgb(28, 124, 214);
+    --element-electric-color: rgb(240, 236, 34);
+    --element-normal-color: rgb(139, 158, 175);
+    --element-ice-color: rgb(34, 216, 240);
+    --element-fighting-color: rgb(239, 157, 3);
+    --elemen-poison-color: rgb(159, 79, 214);
+    --element-ground-color: rgb(176, 125, 60);
+    --element-flyingc-color: rgb(103, 150, 230);
+    --element-psychic-color: rgb(252, 102, 103);
+    --element-bug-color: rgb(118, 216, 0);
+    --element-rock-color: rgb(212, 176, 98);
+    --element-ghost-color: rgb(44, 78, 191);
+    --element-dragon-color: rgb(0, 34, 200);
+    --element-dark-color: rgb(63, 48, 82);
+    --element-steel-color: rgb(3, 113, 157);
+    --element-fairy-color: rgb(246, 98, 233);
+}
