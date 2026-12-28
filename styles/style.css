@@ -34,4 +34,15 @@
 body {
     margin: 0;
     padding: 0;
+    background-color: rgb(136, 148, 190);
 }
+
+h1,h2,h3,h4, input {
+    font-family: "Metrophobic";
+    
+}
+
+p, button  {
+    font-family: "Jersey20";
+}
+
