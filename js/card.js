@@ -1,10 +1,7 @@
-// const types = document.getElementById("types");
 
 function loadCard(element) {
-    console.log(element);
-    
     return/*html*/`
-    <div class="card-container">
+    <div class="card-container ${element.types[0].type.name}">
         <h2>${element.name}</h2>
         <section>
             <div id="types">
@@ -12,6 +9,5 @@ function loadCard(element) {
             </div>
             <img src="${element.sprites.front_default}" alt="">
         </section>
-    </div>
-    `
+    </div>`
 }

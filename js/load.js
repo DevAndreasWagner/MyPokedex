@@ -3,7 +3,6 @@ const limit = 20
 const offset = 0;
 const POKE_API = `https://pokeapi.co/api/v2/pokemon/`;
 let myPokemon = [];
-// let pokeCards = [];
 
 async function loadPokemon() {
     try {
@@ -38,4 +37,4 @@ function showPokemon(pokemon) {
 }
 
 loadPokemon();
-console.log(myPokemon);
+// console.log(myPokemon);
