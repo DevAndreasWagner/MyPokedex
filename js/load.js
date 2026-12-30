@@ -1,10 +1,12 @@
 const content = document.getElementById("content");
 const limit = 20
-const offset = 0;
+let offset = 0;
 const POKE_API = `https://pokeapi.co/api/v2/pokemon/`;
 let myPokemon = [];
 
+
 async function loadPokemon() {
+    const newPokemon = [];
     try {
         const resp = await fetch(POKE_API + `?limit=${limit}&offset=${offset}`);
         if (!resp.ok) {
@@ -18,6 +20,7 @@ async function loadPokemon() {
             const detailResp = await fetch(item.url);
             const detailData = await detailResp.json();
             myPokemon.push(detailData);
+            newPokemon.push(detailData);
         }
     } catch (error) {
         if (error instanceof Error) {
@@ -26,7 +29,7 @@ async function loadPokemon() {
             console.error('Ein unerwarteter Fehler ist aufgetreten:', error)
         }
     }
-
+    
     showPokemon(myPokemon);
 }
 
@@ -34,6 +37,13 @@ function showPokemon(pokemon) {
     pokemon.forEach(element => {
         content.innerHTML += loadCard(element);
     });
+
+}
+function loadMoreCard() {
+    offset += limit;
+    loadPokemon();
+    content.innerHTML = "";
+
 }
 
 loadPokemon();
