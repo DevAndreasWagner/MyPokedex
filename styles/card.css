@@ -14,7 +14,7 @@
 .card-container:hover{
     box-shadow: 0.5rem 0.5rem 1rem;
     transform: rotate(10deg);
-    transition: ease-in-out 250ms;
+    transition:  200ms;
 }
 section{
     display: flex;

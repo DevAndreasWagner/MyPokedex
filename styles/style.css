@@ -46,3 +46,9 @@ p, button  {
     font-family: "Jersey20";
 }
 
+#content {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;  
+}
+
